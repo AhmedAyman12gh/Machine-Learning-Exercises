@@ -1,4 +1,4 @@
-<img width="1295" height="615" alt="image" src="https://github.com/user-attachments/assets/d5963a2f-9e32-43ba-be09-d54805fe2921" /># Machine-Learning-Exercises
+# Machine-Learning-Exercises
 
 Solutions and exercises for Machine Learning practice and learning.
 
